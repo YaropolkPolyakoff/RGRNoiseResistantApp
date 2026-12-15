@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ShannonFanoHamming</AssemblyName>
+    <RootNamespace>ShannonFanoHamming</RootNamespace>
+    <Platforms>AnyCPU</Platforms>
+    <LangVersion>9</LangVersion>
+  </PropertyGroup>
+</Project>
